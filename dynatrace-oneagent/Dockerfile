@@ -1,4 +1,4 @@
-FROM dynatrace/oneagent:latest
+FROM dynatrace/oneagent:1.118.1000
 
 # tar/gzip: the installer "deploys to the host" — which here is this
 # container's own fs — and self-extracts with tar there.
