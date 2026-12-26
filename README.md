@@ -10,10 +10,10 @@ Two complementary pieces for monitoring a Home Assistant OS installation with
 
 ## Install the integration via HACS
 
-[![Open your Home Assistant instance and add this repository to HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=beelieve-ai&repository=ha-dynatrace&category=integration)
+[![Open your Home Assistant instance and add this repository to HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=esukram&repository=ha-dynatrace&category=integration)
 
 1. Click the badge above, or in HACS: **⋮ → Custom repositories** → add
-   `https://github.com/beelieve-ai/ha-dynatrace` with category **Integration**,
+   `https://github.com/esukram/ha-dynatrace` with category **Integration**,
    then download **Dynatrace** and restart Home Assistant.
 2. In Dynatrace, create an access token with the **metrics.ingest** scope.
 3. Settings → Devices & services → **Add integration → Dynatrace**, enter your
@@ -25,7 +25,7 @@ dimensions — chart them with e.g.
 
 ## Install the OneAgent add-on
 
-[![Add repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fbeelieve-ai%2Fha-dynatrace)
+[![Add repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fesukram%2Fha-dynatrace)
 
 OneAgent is host-level software, which HACS (Python integrations only) cannot
 deliver and the read-only HAOS cannot install natively — so the host side ships
