@@ -2,7 +2,7 @@ name: Dynatrace OneAgent
 version: "1.1.6"
 slug: dynatrace_oneagent
 description: Dynatrace OneAgent infrastructure monitoring for Home Assistant OS
-url: https://github.com/beelieve-ai/ha-dynatrace/tree/main/dynatrace-oneagent
+url: https://github.com/esukram/ha-dynatrace/tree/main/dynatrace-oneagent
 arch:
   - aarch64
   - amd64
